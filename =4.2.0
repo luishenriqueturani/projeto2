@@ -1,0 +1,17 @@
+Collecting django-stubs
+  Downloading django_stubs-5.2.7-py3-none-any.whl.metadata (20 kB)
+Requirement already satisfied: django in ./venv/lib64/python3.14/site-packages (from django-stubs) (5.2.8)
+Collecting django-stubs-ext>=5.2.7 (from django-stubs)
+  Downloading django_stubs_ext-5.2.7-py3-none-any.whl.metadata (3.6 kB)
+Collecting types-pyyaml (from django-stubs)
+  Downloading types_pyyaml-6.0.12.20250915-py3-none-any.whl.metadata (1.7 kB)
+Requirement already satisfied: typing-extensions>=4.11.0 in ./venv/lib64/python3.14/site-packages (from django-stubs) (4.15.0)
+Requirement already satisfied: asgiref>=3.8.1 in ./venv/lib64/python3.14/site-packages (from django->django-stubs) (3.10.0)
+Requirement already satisfied: sqlparse>=0.3.1 in ./venv/lib64/python3.14/site-packages (from django->django-stubs) (0.5.3)
+Downloading django_stubs-5.2.7-py3-none-any.whl (507 kB)
+Downloading django_stubs_ext-5.2.7-py3-none-any.whl (10.0 kB)
+Downloading types_pyyaml-6.0.12.20250915-py3-none-any.whl (20 kB)
+Installing collected packages: types-pyyaml, django-stubs-ext, django-stubs
+
+
+Successfully installed django-stubs-5.2.7 django-stubs-ext-5.2.7 types-pyyaml-6.0.12.20250915
